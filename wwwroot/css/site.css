@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 48px 20px;
+  background: #f4f6fb;
+  color: #20243a;
+  font-family: system-ui, sans-serif;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.task-app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 36px;
+  border: 1px solid #e8eaf1;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 16px 48px #29345a12;
+}
+
+.task-header {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #6f63d9;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.task-summary {
+  margin: 8px 0 0;
+  color: #74798c;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+}
+
+.add-form input {
+  min-width: 0;
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #dfe2eb;
+  border-radius: 10px;
+  font: inherit;
+}
+
+.add-button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #6f63d9;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+
+.task-list {
+  display: grid;
+  gap: 10px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid #eceef4;
+  border-radius: 10px;
+}
+
+.task-item form {
+  margin: 0;
+}
+
+.task-toggle {
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid #c9cddd;
+  border-radius: 50%;
+  background: white;
+  color: white;
+  cursor: pointer;
+}
+
+.task-toggle.completed {
+  border-color: #6f63d9;
+  background: #6f63d9;
+}
+
+.task-title {
+  flex: 1;
+}
+
+.task-title.completed {
+  color: #9297a7;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  padding: 5px 8px;
+  border: 0;
+  background: transparent;
+  color: #8a6070;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+
+.empty-state {
+  margin: 24px 0 0;
+  color: #74798c;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .task-app {
+    padding: 24px 18px;
+  }
+}
